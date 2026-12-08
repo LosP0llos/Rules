@@ -40,8 +40,9 @@ payload:
 - PROCESS-NAME,destiny2.exe
 - PROCESS-NAME,destiny2launcher.exe
 
-# - DOMAIN-KEYWORD,gravityshavings.net
-# - DOMAIN-KEYWORD,deadorbit.net
+# Marathon??
+- DOMAIN-KEYWORD,gravityshavings.net
+- DOMAIN-KEYWORD,deadorbit.net
 
 
 
